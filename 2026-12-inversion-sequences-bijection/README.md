@@ -6,6 +6,8 @@ Code accompanying the paper
 
 For $k\ge 3$, the paper gives bijections between the inversion sequences that avoid $102$, $0001$, $0010$, $0^k$ and have $m$ distinct values, and the lattice paths from height $k-2$ to height $0$ with $m$ steps $U=(1,k)$ and $km+k-2$ steps $D=(1,-1)$ that never go below height $0$.
 
+This class of inversion sequences was found by Xun-Tuan Su, who also proved, not bijectively, the formula for the total number of these sequences with $m$ distinct values (part (1) of Theorem 1.1) in the manuscript *On $(102,0^{k-1},0001,0010)$-avoiding inversion sequences* (2026, unpublished; the parameter $k$ there is $k+1$ here). The paper gives a bijective proof of this formula and refines it.
+
 ## Contents
 
 | File | Content |
