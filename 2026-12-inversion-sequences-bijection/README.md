@@ -1,4 +1,4 @@
-# A non-recursive bijection for (102, 0001, 0010, 0^k)-avoiding inversion sequences
+# A non-recursive bijection for $(102,0001,0010,0^k)$-avoiding inversion sequences
 
 Code accompanying the paper
 
