@@ -10,11 +10,11 @@ For $k\ge 3$, the paper gives bijections between the inversion sequences that av
 
 | File | Content |
 |---|---|
-| `lean/Shin26.lean` | Lean 4 formalization of all lemmas and theorems of the paper, and of the remarks in its introduction |
-| `lean/lean-toolchain` | the Lean version used (4.37.1) |
-| `python/bijections.py` | the maps $\Theta$, $\widetilde\Theta$, $\Phi$ and their inverses |
-| `python/list_correspondence.py` | lists $e$, $\Theta(e)$ and $\widetilde\Theta(e)$, one sequence per line |
-| `python/correspondence.txt` | its output for small $k$ and $m$ (644 sequences) |
+| <a href="lean/Shin26.lean" download><code>lean/Shin26.lean</code></a> | Lean 4 formalization of all lemmas and theorems of the paper, and of the remarks in its introduction |
+| <a href="lean/lean-toolchain" download><code>lean/lean-toolchain</code></a> | the Lean version used (4.37.1) |
+| <a href="python/bijections.py" download><code>python/bijections.py</code></a> | the maps $\Theta$, $\widetilde\Theta$, $\Phi$ and their inverses |
+| <a href="python/list_correspondence.py" download><code>python/list_correspondence.py</code></a> | lists $e$, $\Theta(e)$ and $\widetilde\Theta(e)$, one sequence per line |
+| <a href="python/correspondence.txt" download><code>python/correspondence.txt</code></a> | its output for small $k$ and $m$ (644 sequences) |
 
 The commands below are run from this folder.
 
