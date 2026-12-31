@@ -2,7 +2,7 @@
 
 Code accompanying the paper
 
-> Heesung Shin, *A non-recursive bijection for $(102,0001,0010,0^k)$-avoiding inversion sequences*, 2026.
+> Heesung Shin, *A non-recursive bijection for $(102,0001,0010,0^k)$-avoiding inversion sequences*, 2026. [arXiv:2612.48356](https://arxiv.org/abs/2612.48356)
 
 For $k\ge 3$, the paper gives bijections between the inversion sequences that avoid $102$, $0001$, $0010$, $0^k$ and have $m$ distinct values, and the lattice paths from height $k-2$ to height $0$ with $m$ steps $U=(1,k)$ and $km+k-2$ steps $D=(1,-1)$ that never go below height $0$.
 

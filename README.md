@@ -4,7 +4,7 @@ Code accompanying the papers of Heesung Shin: formal proofs, programs and checks
 
 | Folder | Paper | arXiv |
 |---|---|---|
-| [`2026-12-inversion-sequences-bijection`](2026-12-inversion-sequences-bijection) | *A non-recursive bijection for $(102,0001,0010,0^k)$-avoiding inversion sequences* | to appear |
+| [`2026-12-inversion-sequences-bijection`](2026-12-inversion-sequences-bijection) | *A non-recursive bijection for $(102,0001,0010,0^k)$-avoiding inversion sequences* | [arXiv:2612.48356](https://arxiv.org/abs/2612.48356) |
 
 Folders are named `year-month-topic`, after the month in which the folder was created. These names do not change.
 
