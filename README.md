@@ -1,4 +1,4 @@
-# Proofs and Code by Heesung Shin
+# math
 
 Code accompanying the papers of Heesung Shin: formal proofs, programs and checks. Each folder belongs to one paper and is independent of the others; its `README.md` explains the content and how to run it.
 
